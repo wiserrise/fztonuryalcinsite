@@ -13,7 +13,7 @@ export const HOME_SEO = {
   title:
     'Kadıköy Fizyoterapist | En İyi Fizyoterapist Onur Yalçın, Kozyatağı',
   description:
-    "Kadıköy'de erkek pelvik taban fizyoterapisi, manuel terapi, TME (çene eklemi), skolyoz ve klinik pilates alanlarında fizyoterapi ve rehabilitasyon hizmeti. Fizyoterapist Onur Yalçın – Kadıköy Kozyatağı.",
+    "Kadıköy'de fizyoterapi ve fizik tedavi: erkek pelvik taban, manuel terapi, TME (çene eklemi), skolyoz ve klinik pilates. Fizyoterapist Onur Yalçın, Kozyatağı.",
   canonical: `${SITE_URL}/`,
   ogType: 'website',
 }
