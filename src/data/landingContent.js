@@ -31,6 +31,35 @@ export const klinikPilatesIcerik = {
       ]
     },
     {
+      "h2": "Kozyatağı ve yakın semtlerden klinik pilates",
+      "paragraflar": [
+        "Kliniğimiz Kozyatağı Mah. Gülbahar Sk., Ege Yıldız Sitesi No:15, Kadıköy adresindedir; başka şubemiz yoktur. Klinik, Kozyatağı metro istasyonuna yürüme mesafesindedir. Erenköy, Suadiye, Bostancı, Sahrayıcedit, Koşuyolu veya Feneryolu'ndan gelecek danışanlar seans saatini iş ya da okul saatlerinin öncesine veya sonrasına göre seçebilir.",
+        "Hangi semtten gelirseniz gelin süreç aynıdır: ilk randevu değerlendirmedir, program bu değerlendirmeye göre kurulur ve seanslar bire bir yürütülür. Randevular Pazartesi-Cumartesi 09:00-21:00 arasında planlanır."
+      ],
+      "baglantilar": [
+        {
+          "metin": "Kozyatağı fizyoterapist",
+          "yol": "/kozyatagi-fizyoterapist"
+        },
+        {
+          "metin": "Erenköy fizyoterapist",
+          "yol": "/erenkoy-fizyoterapist"
+        },
+        {
+          "metin": "Suadiye fizyoterapist",
+          "yol": "/suadiye-fizyoterapist"
+        },
+        {
+          "metin": "Bostancı fizyoterapist",
+          "yol": "/bostanci-fizyoterapist"
+        },
+        {
+          "metin": "Sahrayıcedit fizyoterapist",
+          "yol": "/sahrayicedit-fizyoterapist"
+        }
+      ]
+    },
+    {
       "h2": "İlk randevunuz nasıl ilerler?",
       "paragraflar": [
         "İlk randevunuz bir egzersiz dersi değil, değerlendirme görüşmesidir; değerlendirmeye ayrıldığı için sonraki seanslardan daha uzun sürer.",
