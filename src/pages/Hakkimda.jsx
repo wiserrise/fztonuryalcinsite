@@ -1,3 +1,4 @@
+import { egitimler } from '../data/egitimler.js'
 import { Link } from 'react-router-dom'
 import Navbar from '../components/Navbar.jsx'
 import Footer from '../components/Footer.jsx'
@@ -88,6 +89,19 @@ export default function Hakkimda() {
 
               <blockquote className="hk-alinti">"Ağrı bir sonuçtur, biz kaynağı iyileştiriyoruz"</blockquote>
             </div>
+          </div>
+        </section>
+
+        <section className="section" style={{ paddingTop: 0 }} aria-labelledby="egitimler-baslik">
+          <div className="container" style={{ maxWidth: 860 }}>
+            <h2 id="egitimler-baslik" className="icerik-h2">Eğitimler ve Sertifikalar</h2>
+            <ul className="icerik-liste">
+              {egitimler.map((e) => (
+                <li key={`${e.kurum}-${e.ad}`}>
+                  <strong>{e.ad}</strong>, {e.kurum} ({e.yil})
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 

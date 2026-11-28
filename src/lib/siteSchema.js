@@ -21,6 +21,7 @@
 // Hizmet kategorileri (services.js) parametre olarak verilir, burada içe aktarılmaz: bu
 // modül her sayfa parçasının ortak paketine girer ve reklam sayfaları da onu indirir.
 
+import { egitimler } from '../data/egitimler.js'
 import { SITE_URL, BRAND, PHONE, LOCATION, CALISMA_SAATLERI, GBP_MAP_URL } from '../config/site.js'
 import { getLandingBySlug, hizmetSayfalari, bolgeSayfalari } from '../data/landings.js'
 
@@ -182,6 +183,13 @@ function kisiTamKaydi() {
       name: 'İstanbul Üniversitesi',
       department: { '@type': 'Organization', name: 'Fizyoterapi ve Rehabilitasyon' },
     },
+    hasCredential: egitimler.map((e) => ({
+      '@type': 'EducationalOccupationalCredential',
+      name: e.ad,
+      credentialCategory: e.tur === 'derece' ? 'degree' : 'certificate',
+      recognizedBy: { '@type': 'CollegeOrUniversity', name: e.kurum },
+      dateCreated: String(e.yil),
+    })),
     worksFor: klinikOzeti(),
   }
 }

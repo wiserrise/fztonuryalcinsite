@@ -4417,6 +4417,14 @@ export const kalcaAgrisiFizyoterapisiIcerik = {
         {
           "metin": "Sporcu kasık ağrısı ve osteitis pubis",
           "yol": "/blog/sporcu-kasik-agrisi-osteitis-pubis"
+        },
+        {
+          "metin": "Kalça kireçlenmesinde fizik tedavi",
+          "yol": "/blog/kalca-kireclenmesi-fizik-tedavi"
+        },
+        {
+          "metin": "Femur başı avasküler nekrozu ve fizik tedavi",
+          "yol": "/blog/femur-basi-avaskuler-nekroz-fizik-tedavi"
         }
       ]
     },
