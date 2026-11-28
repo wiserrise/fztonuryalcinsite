@@ -5,17 +5,18 @@ import { JSON_LD_ID } from '../lib/siteSchema.js'
 // Adres tek yerde tanımlıdır (config/site.js); buradan yeniden dışa aktarılmasının
 // nedeni sayfaların halihazırda useSeo üzerinden içe aktarıyor olmasıdır.
 export { SITE_URL }
-export const DEFAULT_IMAGE = `${SITE_URL}/assets/onur-yalcin-portrait-Pdhc5rvj.jpg`
+export const DEFAULT_IMAGE = `${SITE_URL}/assets/og-fizyoterapist-onur-yalcin.jpg`
 
 // Ana sayfa (landing) SEO metni: index.html'deki statik değerlerle aynı tutulur,
 // blog sayfasından geri dönüldüğünde title/description'ın eski haline dönmesi için.
 export const HOME_SEO = {
   title:
-    'Kadıköy Fizyoterapist | En İyi Fizyoterapist Onur Yalçın, Kozyatağı',
+    'Fizyoterapist Onur Yalçın | Kozyatağı Fizik Tedavi, Kadıköy',
   description:
     "Kadıköy'de fizyoterapi ve fizik tedavi: erkek pelvik taban, manuel terapi, TME (çene eklemi), skolyoz ve klinik pilates. Fizyoterapist Onur Yalçın, Kozyatağı.",
   canonical: `${SITE_URL}/`,
   ogType: 'website',
+  image: `${SITE_URL}/assets/og-fizyoterapist-onur-yalcin.jpg`,
 }
 
 function setMetaTag(attr, key, content) {

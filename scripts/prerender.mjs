@@ -97,7 +97,8 @@ function headDegistir(sablon, { title, description, canonical, image, jsonLd = n
     `<meta property="og:title" content="${kacis(title)}" />`,
     `<meta property="og:description" content="${kacis(description)}" />`,
     canonical ? `<meta property="og:url" content="${kacis(canonical)}" />` : '',
-    image ? `<meta property="og:image" content="${kacis(image)}" />` : '',
+    `<meta property="og:image" content="${kacis(image || SITE_URL + '/assets/og-fizyoterapist-onur-yalcin.jpg')}" />`,
+    `<meta name="twitter:image" content="${kacis(image || SITE_URL + '/assets/og-fizyoterapist-onur-yalcin.jpg')}" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
     `<meta name="twitter:title" content="${kacis(title)}" />`,
     `<meta name="twitter:description" content="${kacis(description)}" />`,
@@ -283,7 +284,23 @@ yaz(
 const heroOnYukle = '<link rel="preload" as="image" type="image/webp" fetchpriority="high" ' +
   'imagesrcset="/assets/hero-onur-yalcin-480.webp 480w, /assets/hero-onur-yalcin-720.webp 720w, /assets/hero-onur-yalcin-1080.webp 1080w" ' +
   'imagesizes="(min-width: 992px) 560px, 92vw" />'
-const anaSayfa = sablon.replace('</head>', `  ${heroOnYukle}\n  ${jsonLdEtiketi(anaSayfaSemasi(serviceCategories))}\n  </head>`)
+const anaOg = [
+  `<meta name="robots" content="index, follow" />`,
+  `<meta property="og:type" content="website" />`,
+  `<meta property="og:site_name" content="Fizyoterapist Onur Yalçın" />`,
+  `<meta property="og:title" content="Fizyoterapist Onur Yalçın | Kozyatağı, Kadıköy" />`,
+  `<meta property="og:description" content="Kozyatağı'ndaki kliniğinde erkek pelvik taban, manuel terapi, skolyoz (Schroth) ve klinik pilates. Randevu: 0507 294 99 00." />`,
+  `<meta property="og:url" content="${SITE_URL}/" />`,
+  `<meta property="og:image" content="${SITE_URL}/assets/og-fizyoterapist-onur-yalcin.jpg" />`,
+  `<meta property="og:image:width" content="1200" />`,
+  `<meta property="og:image:height" content="630" />`,
+  `<meta property="og:locale" content="tr_TR" />`,
+  `<meta name="twitter:card" content="summary_large_image" />`,
+  `<meta name="twitter:title" content="Fizyoterapist Onur Yalçın | Kozyatağı, Kadıköy" />`,
+  `<meta name="twitter:description" content="Kozyatağı'ndaki kliniğinde erkek pelvik taban, manuel terapi, skolyoz (Schroth) ve klinik pilates." />`,
+  `<meta name="twitter:image" content="${SITE_URL}/assets/og-fizyoterapist-onur-yalcin.jpg" />`,
+].join('\n  ')
+const anaSayfa = sablon.replace('</head>', `  ${heroOnYukle}\n  ${anaOg}\n  ${jsonLdEtiketi(anaSayfaSemasi(serviceCategories))}\n  </head>`)
 writeFileSync(resolve(distDir, 'index.html'), await govdeEkle(anaSayfa, '/'), 'utf-8')
 
 const toplam =
