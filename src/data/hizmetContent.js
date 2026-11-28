@@ -973,6 +973,7 @@ export const ceneEklemiTmeIcerik = {
   "primaryCtaMetni": "Randevu için WhatsApp'tan yazın",
   "bolumler": [
     {
+      "gorsel": {"src": "/assets/cene-eklemi-tme-kafatasi-modeli.webp", "alt": "Çene eklemi (TME) fizyoterapisinde eklemin yerini gösteren kafatası modeli", "w": 1063, "h": 1600},
       "h2": "Çene eklemi (TME) nedir, neden şikâyet üretir",
       "paragraflar": [
         "Çene eklemi, kulak deliğinin hemen önünde yer alan ve alt çene kemiğini kafatasına bağlayan eklemdir. Tıptaki adı temporomandibular eklem, kısaltmasıyla TME'dir. Konuşurken, çiğnerken, esnerken ve yutkunurken gün boyunca çok sayıda tekrarla çalışır. Bu yoğun kullanım, küçük bir dengesizliğin bile kısa sürede fark edilir hale gelmesine yol açar.",
@@ -1024,6 +1025,7 @@ export const ceneEklemiTmeIcerik = {
       ]
     },
     {
+      "gorsel": {"src": "/assets/cene-eklemi-tme-ceneler-modeli.webp", "alt": "Çene eklemi (TME) ve diş sıkma anlatımı için alt ve üst çene modeli", "w": 1067, "h": 1600},
       "h2": "Çene kilitlenmesi: ağzın açılmaması ya da kapanmaması",
       "paragraflar": [
         "Çene kilitlenmesi iki farklı biçimde anlatılır. Bazı kişilerde ağız belirli bir noktadan sonra açılmaz ve çene o tarafa doğru kayar. Bazılarında ise ağız açıldıktan sonra kapanmakta zorlanır. İkisi de eklem içi diskin konumu ve çevredeki kasların durumuyla ilişkilidir.",
@@ -2702,6 +2704,7 @@ export const visseralTerapiIcerik = {
   "primaryCtaMetni": "Randevu ve bilgi için yazın",
   "bolumler": [
     {
+      "gorsel": {"src": "/assets/visseral-terapi-organ-modelleri.webp", "alt": "Visseral terapide ele alınan karın organlarını gösteren anatomi modelleri", "w": 1067, "h": 1600},
       "h2": "Mide ve Sindirim Sistemi Sorunlarında Fizyoterapi ve Manuel Terapi",
       "paragraflar": [
         "Geleneksel tedavilere rağmen geçmeyen mide ağrıları, inatçı reflü şikayetleri, halk arasında \"göbek düşmesi\", \"göbek kayması\" veya \"iç sıkıntısı/afakan basması\" olarak adlandırılan durumlar, çoğu zaman karın içi mekanik gerginlikler ve diyafram disfonksiyonu ile bağlantılıdır.",
@@ -2765,6 +2768,7 @@ export const visseralTerapiIcerik = {
       ]
     },
     {
+      "gorsel": {"src": "/assets/visseral-terapi-anatomi-modeli.webp", "alt": "Visseral terapinin kas ve iskelet sistemiyle ilişkisini gösteren anatomi modeli", "w": 1067, "h": 1600},
       "h2": "Tedavi Sürecimiz Nasıl İlerler?",
       "paragraflar": [],
       "liste": [

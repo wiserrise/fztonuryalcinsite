@@ -202,6 +202,11 @@ function BolumIcerik({ b }) {
           ))}
         </div>
       )}
+      {b.gorsel && (
+        <figure className="icerik-gorsel">
+          <img src={b.gorsel.src} alt={b.gorsel.alt} width={b.gorsel.w} height={b.gorsel.h} loading="lazy" decoding="async" />
+        </figure>
+      )}
       {b.baglantilar && b.baglantilar.length > 0 && (
         <p className="icerik-baglanti">
           {b.baglantilar.every((bl) => bl.yol.startsWith('/blog/')) ? 'Ayrıntılı yazı:' : 'İlgili sayfa:'}{' '}

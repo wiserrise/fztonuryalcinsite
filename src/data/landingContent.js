@@ -18,6 +18,7 @@ export const klinikPilatesIcerik = {
   "primaryCtaMetni": "WhatsApp'tan Randevu Alın",
   "bolumler": [
     {
+      "gorsel": {"src": "/assets/klinik-pilates-reformer-studyo.webp", "alt": "Klinik pilates çalışmalarında kullanılan reformer cihazlarının bulunduğu bir stüdyo", "w": 1067, "h": 1600},
       "h2": "Seansları kim yürütüyor?",
       "paragraflar": [
         "Seansları Fizyoterapist Onur Yalçın bizzat yürütüyor. İstanbul Üniversitesi Fizyoterapi ve Rehabilitasyon mezunu; erkek pelvik taban rehabilitasyonu, manuel terapi, Schroth Metodu ile skolyoz rehabilitasyonu (sertifikalı) ve klinik reformer pilates alanlarında çalışıyor.",
@@ -89,6 +90,7 @@ export const klinikPilatesIcerik = {
       ]
     },
     {
+      "gorsel": {"src": "/assets/klinik-pilates-reformer-egzersizi.webp", "alt": "Kadıköy klinik pilates programlarında yer alan reformer üzerinde yapılan bir egzersiz", "w": 1067, "h": 1600},
       "h2": "Kimler klinik pilates programına başvuruyor?",
       "paragraflar": [
         "En sık gelen grup, gün içinde uzun süre oturan ve bel ya da boyun bölgesinde zorlanma tarif eden yetişkinler. Ağrı bir hastalığın belirtisi olabileceği için, süregelen ya da tekrarlayan ağrıda program kurulur."

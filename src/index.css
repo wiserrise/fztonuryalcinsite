@@ -654,3 +654,6 @@ html{scroll-behavior:smooth}
 .hk-ozellik h2{font-size:1.05rem;margin-bottom:var(--sp-1)}
 .hk-ozellik p{margin:0;color:var(--text-light);font-size:.92rem}
 .hk-alinti{margin:var(--sp-10) 0 0;font-size:clamp(1.25rem,2.4vw,1.55rem);line-height:1.4;font-weight:600;color:var(--primary);letter-spacing:-.01em}
+
+.yazi-gorsel{display:block;margin:var(--sp-5) 0}.yazi-gorsel img,.icerik-gorsel img{width:100%;height:auto;border-radius:12px;display:block}
+.icerik-gorsel{margin:var(--sp-5) 0}

@@ -432,6 +432,7 @@ export const erenkoyIcerik = {
   "primaryCtaMetni": "Randevu için arayın: 0507 294 99 00",
   "bolumler": [
     {
+      "gorsel": {"src": "/assets/erenkoy-fizyoterapist-kadikoy-sahili.webp", "alt": "Erenköy fizyoterapist arayanlar için Erenköy'ün bağlı olduğu Kadıköy ilçesinin sahili", "w": 1067, "h": 1600},
       "h2": "Erenköy fizyoterapist arayışında ilk adım neden değerlendirme",
       "paragraflar": [
         "Aynı adı taşıyan şikâyetler birbirinden çok farklı nedenlerden kaynaklanabilir. Boyun ağrısıyla gelen iki kişiden birinde tablo uzun süreli ekran kullanımına bağlı yüklenmeyle ilişkiliyken, diğerinde çene bölgesindeki gerginlik ya da omuz kuşağındaki hareket kısıtlılığı öne çıkabilir.",
@@ -461,6 +462,7 @@ export const erenkoyIcerik = {
       ]
     },
     {
+      "gorsel": {"src": "/assets/erenkoy-fizyoterapist-denge-egzersizi.webp", "alt": "Erenköy'den gelen danışanların fizyoterapi programında yer alabilen denge tahtası çalışması", "w": 901, "h": 1600},
       "h2": "Boyun düzleşmesi ile boyun şikâyetleri arasındaki bağ",
       "paragraflar": [
         "Görüntülemede boyun düzleşmesi görülmesi tek başına ağrının nedeni anlamına gelmez. Düzleşme bulunan birçok kişide şikâyet yoktur; şikâyeti olan birçok kişide ise düzleşme görülmez.",

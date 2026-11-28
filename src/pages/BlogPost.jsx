@@ -24,6 +24,16 @@ const okumaSuresi = (metin = '') => Math.max(1, Math.round(metin.split(/\s+/).fi
 const markdownBilesenleri = {
   // Ara başlıklar içindekiler listesinden bağlantı alabilsin diye kimlik taşır.
   h2: ({ children, node, ...rest }) => <h2 id={baslikId(duzMetin(children))} {...rest}>{children}</h2>,
+  // Görsel: başlık alanı "GENİŞLİKxYÜKSEKLİK" (ilk görselde "|ilk"); ilk görsel hariç tembel yüklenir.
+  img: ({ src, alt, title = '' }) => {
+    const [olcu, ilk] = title.split('|')
+    const [w, h] = (olcu || '').split('x')
+    return (
+      <span className="yazi-gorsel">
+        <img src={src} alt={alt} width={w} height={h} loading={ilk ? 'eager' : 'lazy'} decoding="async" />
+      </span>
+    )
+  },
   a: ({ href = '', children, ...rest }) => {
     if (href.startsWith('/')) {
       return <Link to={href} {...rest}>{children}</Link>
