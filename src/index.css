@@ -657,3 +657,5 @@ html{scroll-behavior:smooth}
 
 .yazi-gorsel{display:block;margin:var(--sp-5) 0}.yazi-gorsel img,.icerik-gorsel img{width:100%;height:auto;border-radius:12px;display:block}
 .icerik-gorsel{margin:var(--sp-5) 0}
+
+.icerik-liste-basit{margin:0.75rem 0 1rem 1.25rem;line-height:1.8}.icerik-liste-basit li{margin:0.3rem 0}

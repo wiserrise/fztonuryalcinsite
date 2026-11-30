@@ -22,6 +22,7 @@
 // modül her sayfa parçasının ortak paketine girer ve reklam sayfaları da onu indirir.
 
 import { egitimler } from '../data/egitimler.js'
+import { kategoriGovde } from '../data/kategoriGovde.js'
 import { SITE_URL, BRAND, PHONE, LOCATION, CALISMA_SAATLERI, GBP_MAP_URL } from '../config/site.js'
 import { getLandingBySlug, hizmetSayfalari, bolgeSayfalari } from '../data/landings.js'
 
@@ -362,7 +363,8 @@ export function kategoriSemasi(kategori) {
       { name: 'Tedavi Yaklaşımlarımız', url: '/tedavi-yaklasimlarimiz' },
       { name: kategori.name, url: yol },
     ]),
-  ])
+    sssDugumu(yol, kategoriGovde[kategori.slug]?.sss),
+  ].filter(Boolean))
 }
 
 const AYLAR = ['ocak', 'şubat', 'mart', 'nisan', 'mayıs', 'haziran', 'temmuz', 'ağustos', 'eylül', 'ekim', 'kasım', 'aralık']

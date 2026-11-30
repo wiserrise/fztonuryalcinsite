@@ -7,6 +7,7 @@ import { useSeo, SITE_URL } from '../hooks/useSeo.js'
 import { getCategoryBySlug, serviceCategories } from '../data/services.js'
 import { LOCATION, BRAND_KISA } from '../config/site.js'
 import { kategoriSemasi, noindexSemasi } from '../lib/siteSchema.js'
+import { kategoriGovde } from '../data/kategoriGovde.js'
 
 // Hizmetin gideceği yer: varsa kendi derin sayfası, yoksa ilgili blog yazısı.
 const hizmetYolu = (s) => s.sayfa || (s.blog ? `/blog/${s.blog}` : null)
@@ -44,6 +45,7 @@ export default function KategoriPage() {
   }
 
   const others = serviceCategories.filter((c) => c.slug !== cat.slug)
+  const govde = kategoriGovde[cat.slug]
 
   return (
     <>
@@ -94,6 +96,44 @@ export default function KategoriPage() {
                 )
               })}
             </div>
+
+            {govde && (
+              <div className="kategori-govde" style={{ maxWidth: 860, margin: '3.5rem auto 0' }}>
+                {govde.bolumler.map((b, i) => (
+                  <section key={b.h2} style={{ marginTop: i ? '2.5rem' : 0 }}>
+                    <h2 className="icerik-h2">{b.h2}</h2>
+                    {b.gorsel && (
+                      <figure className="icerik-gorsel">
+                        <img src={b.gorsel.src} alt={b.gorsel.alt} width={b.gorsel.w} height={b.gorsel.h} loading={i === 0 ? 'eager' : 'lazy'} decoding="async" />
+                      </figure>
+                    )}
+                    {b.paragraflar.map((p, j) => <p key={j} className="icerik-p">{p}</p>)}
+                    {b.maddeler && b.maddeler.length > 0 && (
+                      <ul className="icerik-liste-basit">{b.maddeler.map((m, j) => <li key={j}>{m}</li>)}</ul>
+                    )}
+                  </section>
+                ))}
+                {govde.sss && govde.sss.length > 0 && (
+                  <section style={{ marginTop: '2.5rem' }}>
+                    <h2 className="icerik-h2">Sık Sorulan Sorular</h2>
+                    {govde.sss.map((q) => (
+                      <div key={q.soru} className="kategori-sss">
+                        <h3 style={{ fontSize: '1.08rem', margin: '1.25rem 0 0.4rem', color: 'var(--primary)' }}>{q.soru}</h3>
+                        <p className="icerik-p">{q.cevap}</p>
+                      </div>
+                    ))}
+                  </section>
+                )}
+                {govde.baglantilar && govde.baglantilar.length > 0 && (
+                  <p className="icerik-baglanti" style={{ marginTop: '2rem' }}>
+                    İlgili sayfalar:{' '}
+                    {govde.baglantilar.map((l, j) => (
+                      <span key={l.yol}>{j > 0 && ' · '}<Link to={l.yol}>{l.metin}</Link></span>
+                    ))}
+                  </p>
+                )}
+              </div>
+            )}
 
             {/* CTA */}
             <div

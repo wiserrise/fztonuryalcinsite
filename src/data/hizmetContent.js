@@ -2700,15 +2700,19 @@ export const visseralTerapiIcerik = {
   "metaDescription": "Kadıköy visseral terapi: reflü, mide ağrısı, şişkinlik, göbek düşmesi ve kabızlıkta diyafram, organ mobilizasyonu ve nefes çalışmasıyla fizyoterapi.",
   "h1": "Kadıköy'de Mide ve Sindirim Sistemi Sorunlarında Fizyoterapi (Visseral Terapi)",
   "heroAltBaslik": "Visseral manuel terapi ve bütüncül fizyoterapi yaklaşımlarıyla sindirim organlarının doğal hareketi ve fonksiyonel dengesi",
-  "heroParagraf": "Sindirim sistemi sağlığı yalnızca beslenme ya da kimyasal süreçlerle sınırlı değildir; organların hareketliliği, onları çevreleyen bağ dokular (fasya), diyafram kası ve sinir sistemiyle doğrudan mekanik bir ilişki içindedir.",
+  "heroParagraf": "Kliniğimizde visseral manuel terapi, diyafram nefesi ve bütüncül fizyoterapi yaklaşımları değerlendirme bulgularına göre birlikte planlanır.",
   "primaryCtaMetni": "Randevu ve bilgi için yazın",
   "bolumler": [
     {
-      "gorsel": {"src": "/assets/visseral-terapi-organ-modelleri.webp", "alt": "Visseral terapide ele alınan karın organlarını gösteren anatomi modelleri", "w": 1067, "h": 1600},
+      "gorsel": {
+        "src": "/assets/visseral-terapi-organ-modelleri.webp",
+        "alt": "Visseral terapide ele alınan karın organlarını gösteren anatomi modelleri",
+        "w": 1067,
+        "h": 1600
+      },
       "h2": "Mide ve Sindirim Sistemi Sorunlarında Fizyoterapi ve Manuel Terapi",
       "paragraflar": [
-        "Geleneksel tedavilere rağmen geçmeyen mide ağrıları, inatçı reflü şikayetleri, halk arasında \"göbek düşmesi\", \"göbek kayması\" veya \"iç sıkıntısı/afakan basması\" olarak adlandırılan durumlar, çoğu zaman karın içi mekanik gerginlikler ve diyafram disfonksiyonu ile bağlantılıdır.",
-        "Kliniğimizde uyguladığımız Visseral Manuel Terapi ve bütüncül fizyoterapi yaklaşımları ile sindirim organlarının doğal hareketini ve fonksiyonel dengesini yeniden kazandırmayı hedefliyoruz."
+        "Kliniğimizde visseral manuel terapi, diyafram nefesi ve bütüncül fizyoterapi yaklaşımları değerlendirme bulgularına göre birlikte planlanır."
       ],
       "baglantilar": [
         {
@@ -2719,9 +2723,7 @@ export const visseralTerapiIcerik = {
     },
     {
       "h2": "Hangi Şikayetlerde Yanınızdayız?",
-      "paragraflar": [
-        "Aşağıdaki semptomlar, sindirim organlarının mekanik dolaşımının ve sinirsel iletiminin desteklenmesi gerektiğine işaret eder:"
-      ],
+      "paragraflar": [],
       "liste": [
         {
           "baslik": "Reflü ve Özofagus (Yemek Borusu) Problemleri",
@@ -2734,41 +2736,26 @@ export const visseralTerapiIcerik = {
         {
           "baslik": "Halk Arasında \"Göbek Düşmesi / Göbek Kayması\"",
           "metin": "Göbek deliği çevresinde atma hissi, ağırlık, bulantı, iştahsızlık, halsizlik ve sindirememe hissi."
-        },
-        {
-          "baslik": "Göğüste Baskı ve Afakan Basması Hissi",
-          "metin": "Diyafram spazmına bağlı olarak gelişen nefes darlığı, çarpıntı hissi ve ani iç daralmaları."
-        },
-        {
-          "baslik": "Bağırsak Tembelliği ve Dolaşım Bozuklukları",
-          "metin": "Karın içi dolaşımın yavaşlamasına bağlı kronik kabızlık ve hazımsızlık."
         }
       ]
     },
     {
-      "h2": "Mide ve Yemek Borusu Sorunları Fizyoterapiyle Nasıl İyileşir?",
+      "h2": "Diyafram, Yemek Borusu ve Karın Bölgesi: Visseral Terapide Ele Alınan Başlıklar",
       "paragraflar": [],
       "liste": [
         {
           "baslik": "1. Diyafram ve Özofagus İlişkisi",
-          "metin": "Yemek borusu (özofagus), göğüs boşluğundan karın boşluğuna ana solunum kasımız olan diyaframın içinden geçerek ulaşır. Diyaframda oluşan aşırı gerginlik ve spazm, mide kapağının (sfinkter) kapanma mekanizmasını bozar. Bu durum mide asidinin yukarı kaçmasına (reflü) ve göğüs kafesinde sürekli bir baskı hissine yol açar. Diyafram kasına yönelik gevşetme teknikleri, bu mekanik baskıyı ortadan kaldırır."
-        },
-        {
-          "baslik": "2. Visseral Manuel Terapi (Organ Mobilizasyonu)",
-          "metin": "Mide, karaciğer ve bağırsaklar tıpkı bir eklem gibi kendi eksenlerinde mikro düzeyde hareket eder. Geçirilmiş ameliyatlar, kronik stres, duruş bozuklukları veya enfeksiyonlar organ zarlarında (fasya) gerginlik ve yapışıklıklara neden olur. Uygulanan nazik manuel tekniklerle mide ve çevre organların mobilitesi restore edilir, dokulardaki kan ve lenf dolaşımı hızlandırılır."
-        },
-        {
-          "baslik": "3. Göbek Düşmesi ve Karın Fasyası Rahatlatılması",
-          "metin": "Halk arasında göbek düşmesi olarak bilinen tablo, tıbbi açıdan genellikle karın fasyasının (linea alba ve omentum) gerilmesi, periton içi basınç dengesizliği veya aort damarının karın bölgesindeki yoğun fasya spazmı nedeniyle aşırı belirgin hissedilmesidir. Karın içi doku gerilimini dengeleyen manuel uygulamalar ve nefes terapisi ile bu baskı çözülür."
-        },
-        {
-          "baslik": "4. Vagus Siniri ve Otonom Sinir Sistemi Dengelemesi",
-          "metin": "Mide ve bağırsakların çalışmasını yöneten ana sinir \"Vagus Siniri\"dir. Boyundan çıkıp diyaframı geçerek tüm sindirim sistemine dağılır. Boyun, kafa tabanı ve sırt bölgesine uygulanan fizyoterapi yaklaşımlarıyla sinir iletimi rahatlatılır; vücudun sindirimi ve iyileşmeyi yöneten \"dinlen ve sindir\" (parasempatik) modu aktive edilir."
+          "metin": "Yemek borusu (özofagus), göğüs boşluğundan karın boşluğuna ana solunum kasımız olan diyaframın içinden geçerek ulaşır."
         }
       ]
     },
     {
-      "gorsel": {"src": "/assets/visseral-terapi-anatomi-modeli.webp", "alt": "Visseral terapinin kas ve iskelet sistemiyle ilişkisini gösteren anatomi modeli", "w": 1067, "h": 1600},
+      "gorsel": {
+        "src": "/assets/visseral-terapi-anatomi-modeli.webp",
+        "alt": "Visseral terapinin kas ve iskelet sistemiyle ilişkisini gösteren anatomi modeli",
+        "w": 1067,
+        "h": 1600
+      },
       "h2": "Tedavi Sürecimiz Nasıl İlerler?",
       "paragraflar": [],
       "liste": [
@@ -2782,12 +2769,132 @@ export const visseralTerapiIcerik = {
         },
         {
           "baslik": "Klinik Nefes ve Postür Egzersizleri",
-          "metin": "Karın içi basıncı regüle eden ve diyaframı doğru çalıştıran egzersizler tedaviye entegre edilir."
+          "metin": "Diyafram nefesi ve duruş egzersizleri programa eklenir; ev programı bu egzersizlerle kurulur."
+        }
+      ]
+    },
+    {
+      "h2": "Reflüde diyafram nefesi: Randomize çalışmalar ne gösteriyor?",
+      "paragraflar": [
+        "Yemek borusunun mideye açıldığı noktadaki alt özofagus sfinkteri diyafram kasıyla çevrilidir ve bu iki yapı birlikte mide içeriğinin yukarı kaçmasını önleyen bariyeri oluşturur. 2023'te Dysphagia dergisinde yayımlanan sistematik derlemeye göre diyaframın bu bölgeyi saran kısmı (krus) bariyerin ana bileşenlerinden biridir; diyafram bir iskelet kası olarak kısmen istemli kontrol altındadır ve işlev bozukluğu nefes egzersizleriyle iyileştirilebilir. Derleme bu nedenle diyafram nefesi eğitimini seçilmiş reflü hastalarında belirtileri hafifletme potansiyeli taşıyan bir yöntem olarak ele alır.",
+        "Graz Tıp Üniversitesi'nde yapılan ve 2012'de American Journal of Gastroenterology'de yayımlanan randomize kontrollü çalışmada, eroziv olmayan reflüsü ya da iyileşmiş özofajiti olan 19 hasta dört haftalık aktif nefes eğitimi programına ya da kontrol grubuna ayrıldı. Eğitim grubunda yemek borusunda pH değerinin 4'ün altında kaldığı süre yüzde 9,1'den yüzde 4,7'ye indi ve yaşam kalitesi puanları anlamlı biçimde iyileşti; kontrol grubunda değişiklik görülmedi. Dokuzuncu ay izleminde egzersize devam eden hastalarda gerektiğinde alınan mide asidi baskılayıcı ilaç (proton pompası inhibitörü) kullanımı haftada ortalama 98 mg'dan 25 mg'a düştü, egzersizi bırakanlarda uzun dönem etki görülmedi.",
+        "Mayo Clinic'te yürütülen ve 2021'de aynı dergide yayımlanan randomize kontrollü çalışmada, dik pozisyonda reflüsü pH ölçümüyle doğrulanmış 23 hasta ve 10 sağlıklı gönüllü incelendi. Diyafram nefesinin nefes alma evresinde alt özofagus sfinkteri basıncı 23,1 mmHg'ye karşı 42,2 mmHg ile anlamlı olarak daha yüksek ölçüldü. Yemekten sonra yapılan diyafram nefesi, yalnız gözlemle karşılaştırıldığında hastalarda yemek sonrası reflü olayı sayısını 2,60'tan 0,36'ya indirdi. Diyafram nefesine randomize edilen hastalarda standart yemeği izleyen iki saatlik pencerede yemek borusunun asitle temas süresi yüzde 11,8'den yüzde 5,2'ye geriledi; ikinci günün toplam asit maruziyeti ise diyafram nefesi ile sahte uygulama arasında farklı bulunmadı. Yazarlar yemek sonrası reflü olaylarındaki azalmayı, nefesin sfinkter ile mide arasındaki basınç farkını artırmasına bağladı.",
+        "İlaç kullanımıyla birlikte: Tahran'da 75 hastayla yürütülen ve 8 hafta süren 2021 tarihli karşılaştırmalı çalışmada tüm gruplar günde bir kez 20 mg omeprazol kullanırken, ilaca diyafram nefesi eklenen grupta alt özofagus sfinkteri basıncında olumlu etki saptandı ve yaşam kalitesi üzerindeki etki aerobik egzersiz grubuna göre anlamlı olarak daha büyüktü; yalnız ilaç kullanan kontrol grubunda iki ölçümde de değişiklik görülmedi. Kliniğimizde nefes eğitimi bu çerçevede, kullandığınız ilaçların yanında yürütülen destekleyici bir program olarak planlanır."
+      ]
+    },
+    {
+      "h2": "Diyafram nefesi adım adım nasıl yapılır?",
+      "paragraflar": [
+        "Çalışmalarda kullanılan programlar kısa ve sık tekrarlanan egzersizlere dayanır. 2025'te yayımlanan bir randomize çalışmada katılımcılar beş dakikalık nefes egzersizini dört hafta boyunca günde beş kez uyguladı; Graz çalışmasındaki eğitim programı da dört hafta sürdü. Kliniğimizde temel tekniği şu adımlarla öğretiyoruz:"
+      ],
+      "liste": [
+        {
+          "baslik": "Sırt üstü, dizleriniz bükülü ve ayak tabanlarınız yerde olacak şekilde uzanın; bir elinizi göğsünüze, diğerini göbeğinizin hemen üstüne koyun.",
+          "metin": ""
+        },
+        {
+          "baslik": "Burnunuzdan yavaşça nefes alın ve nefesi karnınıza doğru yönlendirin; karnınızdaki el yükselirken göğsünüzdeki el mümkün olduğunca sabit kalsın.",
+          "metin": ""
+        },
+        {
+          "baslik": "Omuzlarınızı ve boynunuzu kaldırmadan alt kaburgalarınızın yanlara doğru açıldığını hissetmeye çalışın.",
+          "metin": ""
+        },
+        {
+          "baslik": "Nefesinizi zorlamadan, alırken harcadığınızdan daha uzun bir sürede verin; karnınızdaki el yavaşça aşağı insin.",
+          "metin": ""
+        },
+        {
+          "baslik": "Teknik oturduğunda aynı nefesi oturarak ve ayakta tekrarlayın. Mayo çalışmasında olduğu gibi yemekten sonra dik oturarak yapılan uygulama da programa eklenir.",
+          "metin": ""
+        },
+        {
+          "baslik": "Baş dönmesi ya da parmaklarda karıncalanma hissederseniz egzersize ara verin ve normal nefesinize dönün.",
+          "metin": ""
+        }
+      ]
+    },
+    {
+      "h2": "İrritabl bağırsak sendromunda karın bölgesine manuel uygulama çalışmaları",
+      "paragraflar": [
+        "Fransa'da tedaviye yanıt vermeyen irritabl bağırsak sendromu olan 31 hastayla yapılan, plasebo kontrollü çapraz tasarımlı randomize çalışmada (Journal of Digestive Diseases, 2013) visseral osteopatik uygulama; kişilerin bildirdiği ishal, karın şişkinliği ve karın ağrısında anlamlı iyileşmeyle ilişkili bulundu, kabızlık ise anlamlı olarak değişmedi. Uygulama rektal duyarlılığı da azalttı; plasebo uygulamada bu değişiklik görülmedi. Depresyon puanlarında ve kolon geçiş süresinde ise değişiklik saptanmadı. Çalışmanın bitiminden bir yıl sonra ishal, şişkinlik ve ağrı puanları başlangıca göre hâlâ anlamlı olarak düşüktü.",
+        "Roma III ölçütlerini karşılayan 30 hastayla yapılan sahte uygulama kontrollü pilot çalışmada (European Journal of Gastroenterology & Hepatology, 2012) bir hafta arayla iki seans uygulandı. Hastalar 2'ye 1 oranında osteopati ya da sahte uygulama grubuna ayrıldı. Yedinci günde belirti şiddetindeki düşüş osteopati grubunda sahte uygulamaya göre daha belirgindi (başlangıca göre yüzde 32,2'ye karşı yüzde 9,0); 28. günde iki grup arasındaki fark sürmedi, dışkılama sıklığı ve kıvamı da değişmedi.",
+        "2014'te Journal of the American Osteopathic Association'da yayımlanan sistematik derleme beş randomize çalışmayı ve toplam 204 hastayı inceledi. Çalışmaların tamamı düşük yanlılık riskli olarak değerlendirildi ve hepsi osteopatik manuel uygulamayla sahte uygulamaya ya da yalnız standart bakıma göre daha belirgin kısa dönem iyileşme bildirdi; üç çalışmada fark izlem sonunda da anlamlı kaldı. Derlemeye alınan çalışmaların tümü, Roma ölçütlerine göre irritabl bağırsak sendromu tanısı almış yetişkinlerle yapılmıştır."
+      ]
+    },
+    {
+      "h2": "Kronik kabızlık ve dışkılamada kas koordinasyonu (dissinerji)",
+      "paragraflar": [
+        "Dissinerjik defekasyon, dışkılama sırasında pelvik taban kaslarının uyumlu çalışmamasıyla ortaya çıkan ve kronik kabızlığa yol açan anorektal bir bozukluktur. Amerikan ve Avrupa motilite derneklerinin (ANMS-ESNM) 2015 ortak uzlaşı raporu, görsel ve sözel geri bildirimle yapılan biofeedback tedavisini dissinerjik defekasyona bağlı kabızlığın kısa ve uzun dönem tedavisinde en yüksek öneri düzeyiyle (Düzey I, Derece A) önerir. Aynı rapor biofeedback'i dışkı kaçırmada Düzey II, Derece B ile önerir ve yöntemin güvenli olduğunu vurgular.",
+        "Bu tablo karın içinden çok pelvik taban kaslarının koordinasyonunu ilgilendirdiği için, erkeklerde dışkılama sırasında kasılma, ıkınma güçlüğü ve tam boşaltamama hissi gibi yakınmalar kliniğimizde erkek pelvik taban fizyoterapisi kapsamında ele alınır. Pelvik taban kaslarını gevşetmeyi ve doğru ıkınma düzenini öğrenmeyi amaçlayan çalışmaların ayrıntıları erkek pelvik taban sayfamızda ve anismus yazımızda yer alıyor."
+      ]
+    },
+    {
+      "h2": "Çalışmaların kapsamı: Kimlerle yapıldı, nerede dikkat gerekir?",
+      "paragraflar": [
+        "Reflü üzerine yapılan nefes eğitimi çalışmalarının kapsamı belirlidir. Graz çalışmasına büyük hiatal fıtığı olan ya da daha önce reflü ameliyatı geçiren hastalar alınmadı. 2025 tarihli randomize çalışma da 2 cm'den büyük hiatal fıtığı olanları, alt özofagus sfinkterine yönelik ameliyat geçirenleri ve nefes egzersizini yapamayacak durumdakileri dışladı. İrritabl bağırsak çalışmalarının tamamı tanısı konmuş yetişkinlerle yürütülmüştür; ANMS-ESNM raporu ise çocukluk çağı kabızlığında biofeedback kullanımını desteklemez.",
+        "Bu nedenle kliniğimizde ilk görüşmede mevcut tanılarınız, kullandığınız ilaçlar, geçirilmiş karın ve mide ameliyatları ile hiatal fıtık öyküsü ayrıntılı olarak sorulur. Karın bölgesine manuel uygulama yapılıp yapılmayacağına ve nefes programının hangi pozisyonlarda kurulacağına bu bilgiler ve değerlendirme bulguları birlikte ele alınarak karar verilir."
+      ]
+    },
+    {
+      "h2": "Bir seans nasıl ilerler?",
+      "paragraflar": [
+        "Seansın içeriği kişiden kişiye değişse de akış aynı mantığı izler:"
+      ],
+      "liste": [
+        {
+          "baslik": "Öykü",
+          "metin": "Yakınmanın yemekle, pozisyonla ve günün saatiyle ilişkisi, mevcut tanı ve tetkik sonuçları konuşulur."
+        },
+        {
+          "baslik": "Gözlem ve değerlendirme",
+          "metin": "Dinlenme sırasındaki nefes düzeni, göğüs kafesi ve karın hareketi, duruş ve omurga hareketliliği incelenir."
+        },
+        {
+          "baslik": "Uygulama",
+          "metin": "Değerlendirmeye göre diyafram, göğüs kafesi, omurga ve karın bölgesine yönelik nazik manuel teknikler uygulanır."
+        },
+        {
+          "baslik": "Nefes eğitimi",
+          "metin": "Diyafram nefesi önce sırt üstü, sonra oturarak çalışılır; doğru tekniğin nasıl hissedildiği seansta birlikte kontrol edilir."
+        },
+        {
+          "baslik": "Ev programı",
+          "metin": "Gün içine yayılan kısa nefes egzersizleri ve yemek sonrası uygulama planı birlikte belirlenir."
+        },
+        {
+          "baslik": "Yeniden değerlendirme",
+          "metin": "Sonraki görüşmelerde yakınmalardaki değişim ve ilk bulgular karşılaştırılarak program güncellenir."
         }
       ]
     }
   ],
-  "sss": [],
+  "sss": [
+    {
+      "soru": "Reflü için nefes egzersizi işe yarar mı?",
+      "cevap": "2012 Graz ve 2021 Mayo Clinic randomize çalışmalarında diyafram nefesi eğitimi yemek borusunun asitle temas süresini ve reflü olayı sayısını azalttı. Kliniğimizde nefes eğitimi, kullandığınız ilaçların yanında yürütülen destekleyici bir program olarak planlanır."
+    },
+    {
+      "soru": "Diyafram nefesi günde kaç kez yapılmalı?",
+      "cevap": "2025 tarihli bir randomize çalışmada beş dakikalık egzersiz dört hafta boyunca günde beş kez uygulandı; Mayo çalışmasında ise nefes yemekten sonra yapıldı. Kliniğimizde sıklık ve pozisyonlar değerlendirmeye göre belirlenir ve ev programına eklenir."
+    },
+    {
+      "soru": "Visseral terapi nedir?",
+      "cevap": "Visseral terapi, karın bölgesine ve çevre dokulara yönelik nazik manuel uygulamaların adıdır; bilimsel çalışmalarda sıklıkla visseral osteopati ya da osteopatik manuel uygulama başlığıyla geçer. Kliniğimizde bu uygulamalar diyafram nefesi, duruş ve omurga çalışmasıyla birlikte planlanır."
+    },
+    {
+      "soru": "Visseral terapi irritabl bağırsak sendromunda etkili mi?",
+      "cevap": "2014 tarihli sistematik derlemedeki beş randomize çalışmanın tamamı, osteopatik manuel uygulamayla sahte uygulamaya ya da standart bakıma göre daha belirgin kısa dönem iyileşme bildirdi. 2013 Fransız çalışmasında ishal, şişkinlik ve karın ağrısı puanları bir yıl sonra da başlangıca göre düşüktü."
+    },
+    {
+      "soru": "Kabızlıkta fizyoterapi yapılır mı?",
+      "cevap": "Dışkılama sırasında pelvik taban kaslarının uyumsuz çalıştığı dissinerjik kabızlıkta ANMS-ESNM 2015 uzlaşı raporu biofeedback tedavisini en yüksek öneri düzeyiyle önerir. Erkeklerde bu yakınmalar kliniğimizde erkek pelvik taban fizyoterapisi kapsamında değerlendirilir."
+    },
+    {
+      "soru": "İlk seansa gelirken nelere dikkat etmeliyim?",
+      "cevap": "Hareketi kısıtlamayan rahat bir kıyafet yeterlidir. Varsa tetkik sonuçlarınızı ve kullandığınız ilaçların listesini yanınızda getirmeniz, değerlendirmenin daha ayrıntılı yapılmasını sağlar."
+    }
+  ],
   "gorselAltMetinleri": []
 }
 
