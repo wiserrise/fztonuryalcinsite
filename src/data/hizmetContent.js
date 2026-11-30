@@ -2358,6 +2358,10 @@ export const erkekPelvikTabanIcerik = {
         {
           "metin": "Kronik Pelvik Ağrı Sendromu",
           "yol": "/blog/kronik-pelvik-agri-sendromu-erkek"
+        },
+        {
+          "metin": "Testis ağrısı ve pelvik taban",
+          "yol": "/blog/testis-agrisi-pelvik-taban"
         }
       ]
     },
