@@ -5772,6 +5772,14 @@ export const omuzAgrisiDonukOmuzIcerik = {
       ],
       "baglantilar": [
         {
+          "metin": "Omuz sıkışma sendromu ve fizik tedavi",
+          "yol": "/blog/omuz-sikisma-sendromu-fizik-tedavi"
+        },
+        {
+          "metin": "Donuk omuz belirtileri ve evreleri",
+          "yol": "/blog/donuk-omuz-belirtileri-ve-evreleri"
+        },
+        {
           "metin": "Kadıköy ameliyat sonrası rehabilitasyon",
           "yol": "/ameliyat-sonrasi-rehabilitasyon-kadikoy"
         },
