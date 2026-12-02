@@ -5149,6 +5149,7 @@ export const manuelTerapiIcerik = {
       ]
     },
     {
+      "gorsel": {"src": "/assets/manuel-terapi-kadikoy-omuz-mobilizasyonu.webp", "alt": "Kadıköy manuel terapi uygulamasında omuz ve sırt bölgesine elle yapılan çalışma", "w": 1600, "h": 1066},
       "h2": "Hangi durumlarda elle uygulama düşünülür",
       "paragraflar": [
         "Kadıköy manuel terapi başvurularında en sık düşünülen tablolar şunlardır: boyun ve sırt bölgesinde hareket kısıtlılığı, belde oturma ya da eğilmeyle artan tutukluk, omuzda kolu kaldırırken zorlanma ve çene açılırken hissedilen sınırlılık. Bu başlıkların her biri için ayrı bir değerlendirme yapılır.",
@@ -6579,6 +6580,7 @@ export const sporMasajiKlinikMasajIcerik = {
       ]
     },
     {
+      "gorsel": {"src": "/assets/spor-masaji-kadikoy-antrenman-ekipmani.webp", "alt": "Kadıköy spor masajı alan sporcuların antrenmanında kullanılan kettlebell ağırlıkları", "w": 1600, "h": 1067},
       "h2": "Kasta gerginlik nasıl oluşur",
       "paragraflar": [
         "Kaslar tekrar eden yüke, yetersiz toparlanmaya ya da sürekli aynı pozisyonda çalışmaya yanıt olarak gerginlik biriktirebilir. Sprint ve zıplama gibi hızlı hareketler, uzun mesafe koşusu, ağırlık çalışması ve masa başında geçen uzun saatler aynı sonuca farklı yollardan götürür. Kişi bunu çoğunlukla sertlik, çekilme hissi ya da hareketin sonuna doğru beliren bir kısıtlılık olarak tarif eder.",

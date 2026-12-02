@@ -55,6 +55,14 @@ export const kozyatagiIcerik = {
       ],
       "baglantilar": [
         {
+          "metin": "Kadıköy manuel terapi",
+          "yol": "/manuel-terapi-kadikoy"
+        },
+        {
+          "metin": "Suadiye fizyoterapist",
+          "yol": "/suadiye-fizyoterapist"
+        },
+        {
           "metin": "Ofis çalışanları için fizyoterapi",
           "yol": "/ofis-calisanlari-fizyoterapi-kadikoy"
         }
@@ -449,6 +457,14 @@ export const erenkoyIcerik = {
       ],
       "baglantilar": [
         {
+          "metin": "Kadıköy manuel terapi",
+          "yol": "/manuel-terapi-kadikoy"
+        },
+        {
+          "metin": "Suadiye fizyoterapist",
+          "yol": "/suadiye-fizyoterapist"
+        },
+        {
           "metin": "Ofis çalışanları için fizyoterapi",
           "yol": "/ofis-calisanlari-fizyoterapi-kadikoy"
         }
@@ -672,6 +688,7 @@ export const suadiyeIcerik = {
       ]
     },
     {
+      "gorsel": {"src": "/assets/suadiye-fizyoterapist-kadikoy-sahili.webp", "alt": "Suadiye fizyoterapist arayanlar için Suadiye'nin bağlı olduğu Kadıköy ilçesinin sahili", "w": 1067, "h": 1600},
       "h2": "Ayak bileği burkulması neden tekrarlama eğiliminde",
       "paragraflar": [
         "Ayak bileği burkulması sonrasında ağrı ve şişlik gerilediğinde tablo bitmiş görünür. Oysa burkulma sırasında zedelenen yapılar arasında bedenin eklem konumunu algılama duyusu da vardır; bu duyu geri kazandırılmadığında aynı hareket yeniden burkulmaya yol açabilir.",
@@ -726,6 +743,10 @@ export const suadiyeIcerik = {
         "Bu çalışma sporun yerine geçmez, sporu sürdürebilmeyi hedefler. Hangi hareketlerin programa gireceği spor dalına ve değerlendirmede çıkan bulgulara göre belirlenir."
       ],
       "baglantilar": [
+        {
+          "metin": "Kadıköy manuel terapi",
+          "yol": "/manuel-terapi-kadikoy"
+        },
         {
           "metin": "Kadıköy klinik pilates",
           "yol": "/klinik-pilates-kadikoy"
@@ -879,6 +900,10 @@ export const bostanciIcerik = {
       ],
       "baglantilar": [
         {
+          "metin": "Suadiye fizyoterapist",
+          "yol": "/suadiye-fizyoterapist"
+        },
+        {
           "metin": "Kadıköy nörolojik rehabilitasyon",
           "yol": "/norolojik-rehabilitasyon-kadikoy"
         }
@@ -893,6 +918,7 @@ export const bostanciIcerik = {
       ]
     },
     {
+      "gorsel": {"src": "/assets/bostanci-fizyoterapist-yuruyus-kosu.webp", "alt": "Bostancı fizyoterapist arayanlar için rehabilitasyon sonrası yürüyüş ve koşuya dönüş", "w": 1600, "h": 1067},
       "h2": "İnme sonrası dönemde neler çalışılıyor",
       "paragraflar": [
         "İnme sonrası dönemde program, etkilenen tarafın hareketini geri kazandırmaya ve iki tarafın birlikte çalışmasına yönelir. Değerlendirmede kas tonusu, hareketin hangi kalıpta ortaya çıktığı, denge ve yürüyüşün nasıl ilerlediği incelenir.",
