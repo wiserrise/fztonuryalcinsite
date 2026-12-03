@@ -1738,6 +1738,7 @@ export const idrarKacirmaIcerik = {
       ]
     },
     {
+      "gorsel": {"src": "/assets/idrar-kacirma-kadikoy-pelvis-iskelet-modeli.webp", "alt": "Kadıköy idrar kaçırma fizyoterapisinde pelvik taban kaslarının tutunduğu leğen kemiğini gösteren iskelet modeli", "w": 1066, "h": 1600},
       "h2": "Mahremiyet, onam ve süreç boyunca haklarınız",
       "paragraflar": [
         "Bu alandaki en sık tereddüt, değerlendirmenin nasıl yapılacağıdır. Uygulanacak her adım öncesinde ne yapılacağı anlatılır ve onayınız alınır. Ne yapıldığını bilmediğiniz hiçbir işlem uygulanmaz.",
@@ -1974,6 +1975,7 @@ export const hamilelikFizyoterapisiIcerik = {
       ]
     },
     {
+      "gorsel": {"src": "/assets/hamilelik-fizyoterapisi-kadikoy-gebelik-donemi.webp", "alt": "Kadıköy hamilelik fizyoterapisi alan anne adayının gebelik dönemindeki karın bölgesi", "w": 1067, "h": 1600},
       "h2": "Trimesterlere göre neyin değiştiği",
       "paragraflar": [
         "Gebeliğin her dönemi aynı ihtiyaçları taşımaz. Program dönemin koşullarına göre uyarlanır.",
