@@ -4770,6 +4770,10 @@ export const karpalTunelTenisciDirsegiIcerik = {
       ],
       "baglantilar": [
         {
+          "metin": "Tenisçi dirseği: belirtileri, tedavisi ve egzersizleri",
+          "yol": "/blog/tenisci-dirsegi"
+        },
+        {
           "metin": "Kadıköy boyun fıtığı fizyoterapisi",
           "yol": "/boyun-fitigi-kadikoy"
         },
