@@ -689,3 +689,6 @@ html{scroll-behavior:smooth}
   .ae-cta .btn{flex:1 1 100%;justify-content:center}
   .ae-alt{font-size:1.12rem}
 }
+/* İlk ekran metni (mobilde LCP öğesi) animasyonsuz görünür: opaklıktan başlayan giriş animasyonu
+   LCP'yi geciktiriyordu (Lighthouse mobil 10.12: 3,3 sn → 4,4 sn). */
+#hero-text.animate-fade-in-up{animation:none;opacity:1}
