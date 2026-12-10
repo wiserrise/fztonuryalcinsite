@@ -1,6 +1,7 @@
 // Reklam sayfalarındaki güven bloğunun verisi.
 //
-// Puan, yorum sayısı ve alıntılar Google İşletme Profili'nden 9 Ekim 2026'da okundu;
+// Puan ve yorum sayısı Google Haritalar'dan 10 Aralık 2026'da okundu (5,0 · 34 yorum);
+// alıntılar Google İşletme Profili'nden 9 Ekim 2026'da okundu;
 // sitede otomatik güncellenmez. Yeni yorum geldikçe sayı ve tarih elle güncellenir.
 // Alıntılar yorumlardan BİREBİR alınır, yalnızca kısaltılır ("(…)" ile işaretlenir);
 // kelime değiştirilmez. Yorumcu adı soyadın baş harfiyle kısaltılır.
@@ -9,8 +10,8 @@
 
 export const GOOGLE_PUAN = {
   puan: '5,0',
-  yorumSayisi: 28,
-  okunduTarih: '9 Ekim 2026',
+  yorumSayisi: 34,
+  okunduTarih: '10 Aralık 2026',
 }
 
 export const GOOGLE_YORUMLARI = {

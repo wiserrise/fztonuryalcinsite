@@ -659,3 +659,33 @@ html{scroll-behavior:smooth}
 .icerik-gorsel{margin:var(--sp-5) 0}
 
 .icerik-liste-basit{margin:0.75rem 0 1rem 1.25rem;line-height:1.8}.icerik-liste-basit li{margin:0.3rem 0}
+
+/* ===== Ana sayfa ilk ekranı (Kadıköy reklam açılış sayfası, 10.12.2026) ===== */
+/* Mobilde metin (H1, arama/WhatsApp, puan, adres) önce gelir; fotoğraf altta ve küçük. */
+.ae-rozet{display:inline-flex;align-items:center;gap:.45rem;padding:.45rem .9rem;background:rgba(255,255,255,.1);border-radius:20px;font-size:.86rem;font-weight:600;color:var(--secondary);margin-bottom:1.25rem}
+.ae-alt{font-size:1.25rem;font-weight:600;color:rgba(255,255,255,.94);margin-bottom:1.4rem;line-height:1.45}
+.ae-metin{font-size:1.02rem;color:rgba(255,255,255,.8);margin-bottom:1.25rem;line-height:1.75}
+.ae-hizmetler{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.5rem;padding:0;list-style:none}
+.ae-hizmetler a{display:inline-block;padding:.38rem .8rem;border:1px solid rgba(255,255,255,.28);border-radius:999px;color:rgba(255,255,255,.92);font-size:.9rem;font-weight:500;text-decoration:none;transition:border-color .2s,color .2s}
+.ae-hizmetler a:hover{border-color:var(--secondary);color:var(--secondary)}
+.ae-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.ae-cta .btn{display:inline-flex;align-items:center}
+.ae-cta .hero-btn-outline{border-color:rgba(255,255,255,.35)}
+.ae-guven{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;margin:1.1rem 0 1.5rem}
+.ae-guven-oge{display:inline-flex;align-items:center;gap:.45rem;color:rgba(255,255,255,.9);font-size:.95rem;text-decoration:none}
+.ae-guven-oge:hover span:last-child{text-decoration:underline}
+.ae-guven-oge svg{color:var(--secondary)}
+.ae-yildiz{color:#fbbc04;letter-spacing:1px;font-size:1rem}
+.ae-form-link{margin-top:1rem;font-size:.92rem;color:rgba(255,255,255,.72)}
+.ae-form-link a{color:var(--secondary);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+#randevu-formu{scroll-margin-top:90px}
+@media (max-width:991px){
+  #hero{min-height:auto !important;padding-top:96px !important}
+  #hero-text{order:1 !important}
+  #hero-image-container{order:2 !important;margin:0 auto !important;width:100%;max-width:300px}
+  #hero .container > div{gap:2.5rem !important}
+}
+@media (max-width:480px){
+  .ae-cta .btn{flex:1 1 100%;justify-content:center}
+  .ae-alt{font-size:1.12rem}
+}
