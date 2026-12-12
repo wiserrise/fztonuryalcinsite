@@ -1,0 +1,17 @@
+// Önizleme (12.12.2026): canlıya çıkmadan önce Padişah'ın bakacağı kopya, ajans alan adında.
+// wiserrise.com bölgesi Wisbury hesabında (fd526); özel alan adı yalnız aynı hesaptaki worker'a bağlanır.
+// Yüklenen klasör scripts/onizleme-hazirla.mjs çıktısıdır (noindex, robots Disallow, form kapalı, Google etiketi yok).
+// Asıl yayın değildir; müşterinin alan adı ve hesabı (wrangler.jsonc) bu dosyadan etkilenmez.
+// Yayın: npm run build && node scripts/onizleme-hazirla.mjs && npx wrangler deploy -c wrangler.onizleme-wiserrise.jsonc
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "fztonuryalcin-onizleme",
+  "account_id": "fd526ee96d1975c25ffee43592d2c7f7",
+  "compatibility_date": "2026-07-28",
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "onur.wiserrise.com", "custom_domain": true },
+    { "pattern": "onur-onizleme.wiserrise.com", "custom_domain": true }
+  ],
+  "assets": { "directory": "./_onizleme", "not_found_handling": "404-page" }
+}
