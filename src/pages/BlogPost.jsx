@@ -14,6 +14,7 @@ import YazarKarti, { YazarSatiri, YazarMini } from '../components/YazarKarti.jsx
 import Icindekiler from '../components/Icindekiler.jsx'
 import OkumaCubugu from '../components/OkumaCubugu.jsx'
 import { baslikId, duzMetin, markdownBasliklari } from '../lib/baslikId.js'
+import { atifsiz } from '../lib/atifsiz.js'
 
 // Dakikada ~200 kelime; en az 1 dk.
 const okumaSuresi = (metin = '') => Math.max(1, Math.round(metin.split(/\s+/).filter(Boolean).length / 200))
@@ -83,7 +84,8 @@ export default function BlogPost() {
   const secilmis = (post.ilgili || [])
     .map((pid) => blogPosts.find((p) => p.id === pid))
     .filter((p) => p && p.id !== post.id)
-  const basliklar = markdownBasliklari(post.content)
+  const icerik = atifsiz(post.content)
+  const basliklar = markdownBasliklari(icerik)
   const related = secilmis.length > 0
     ? secilmis
     : blogPosts.filter((p) => p.id !== post.id).slice(0, 3)
@@ -110,7 +112,7 @@ export default function BlogPost() {
           </nav>
           <span className="yazi-kategori">{post.category}</span>
           <h1>{post.title}</h1>
-          <YazarSatiri dk={okumaSuresi(post.content)} />
+          <YazarSatiri dk={okumaSuresi(icerik)} />
         </div>
       </header>
 
@@ -141,7 +143,7 @@ export default function BlogPost() {
         </aside>
         <div className="yazi-ana">
         <div className="blog-content" id="yazi-metni">
-          <ReactMarkdown remarkPlugins={[remarkGfm]} components={markdownBilesenleri}>{post.content}</ReactMarkdown>
+          <ReactMarkdown remarkPlugins={[remarkGfm]} components={markdownBilesenleri}>{icerik}</ReactMarkdown>
         </div>
 
         <YazarKarti />
